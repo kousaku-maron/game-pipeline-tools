@@ -1,0 +1,11 @@
+; Minimal isolated project used only for Cascadeur FBX import validation.
+config_version=5
+
+[application]
+
+config/name="Cascadeur Multi-Take Validation"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
